@@ -1,0 +1,7 @@
+Asset ID,Asset Name,Asset Category,Description,Owner,Confidentiality,Integrity,Availability
+AST-001,Nextcloud Application,Software,Self-hosted file storage and collaboration application,IT Administrator,High,High,High
+AST-002,Application Server,Infrastructure,Server hosting the Nextcloud application,IT Administrator,High,High,High
+AST-003,Database,Data,Database containing user accounts and application metadata,IT Administrator,High,High,High
+AST-004,Stored User Files,Information,Files and documents uploaded by authorised users,Data Owner,High,High,High
+AST-005,User Accounts,Information,User identities and account information used to access Nextcloud,IT Administrator,High,High,High
+AST-006,Backup Repository,Infrastructure,Backup storage containing copies of application data and configuration,IT Administrator,High,High,High

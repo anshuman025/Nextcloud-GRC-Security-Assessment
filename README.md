@@ -1,111 +1,183 @@
-# Nextcloud – GRC & Information Security Assessment
+# Nextcloud – GRC & Information Security Risk Assessment
 
-**Project Status:** In Progress  
-**Assessment Type:** Independent, Project-Based GRC Assessment  
+**Project Type:** Independent GRC Portfolio Project  
 **Reference Platform:** Nextcloud  
-**Primary Framework:** ISO/IEC 27001:2022
+**Assessment Scenario:** Hypothetical self-hosted deployment  
+**Primary Reference Framework:** ISO/IEC 27001:2022  
+**Status:** Risk assessment documentation prepared; validation and treatment activities pending.
 
-## Project Overview
+## 1. Project Overview
 
-This project focuses on developing a practical Governance, Risk and Compliance (GRC) and Information Security Assessment of a hypothetical self-hosted Nextcloud deployment.
+This project presents an independent, scenario-based Governance, Risk and Compliance (GRC) and Information Security Risk Assessment of a hypothetical self-hosted Nextcloud deployment used by an organisation for internal file storage and collaboration.
 
-The assessment aims to explore how an organisation can identify information security risks, evaluate security requirements, assess control applicability, document evidence requirements and develop appropriate risk treatment recommendations.
+The objective is to demonstrate a structured approach to identifying information assets, understanding potential threats and vulnerabilities, evaluating information security risks, and proposing appropriate risk treatment actions.
 
-The project is being developed as an independent learning and professional portfolio exercise.
+The project is developed as a practical learning exercise and professional portfolio demonstration.
 
-## Project Objectives
+## 2. Project Objectives
 
-- Understand the business and technical context of a self-hosted Nextcloud deployment.
 - Define the assessment scope, assumptions and limitations.
-- Identify and classify information assets.
-- Identify relevant threats, potential vulnerabilities and security risks.
-- Develop a structured risk assessment and treatment approach.
-- Assess relevant ISO/IEC 27001:2022 requirements and Annex A controls.
-- Document control applicability and implementation considerations.
-- Identify evidence requirements and potential control gaps.
-- Develop findings and remediation recommendations.
+- Identify and document relevant information assets.
+- Identify potential threats and vulnerabilities.
+- Develop a consistent risk scoring methodology.
+- Assess and prioritise information security risks.
+- Develop risk treatment recommendations.
+- Identify the evidence required to validate relevant security controls.
+- Document the assessment approach and results.
 
-## Planned Assessment Areas
+## 3. Assessment Scope
 
-| Area | Planned Coverage |
+The assessment focuses on four information security areas:
+
+| Assessment Area | Focus |
 |---|---|
-| Project Governance | Objectives, scope, roles and assessment boundaries |
-| Asset Management | Information assets, classification and ownership |
-| Threat & Vulnerability | Threat scenarios and potential weaknesses |
-| Risk Management | Risk identification, analysis and treatment |
-| ISO 27001 | Clauses 4–10 and Annex A assessment |
-| Control Mapping | Control applicability and framework references |
-| Evidence Management | Evidence identification and verification requirements |
-| Findings & Remediation | Documented gaps and corrective actions |
-| Reporting | Assessment summaries and recommendations |
+| User Access & Authentication | User permissions, privileged access and authentication security |
+| Data Protection & File Storage | File security, access permissions and external sharing |
+| Backup & Recovery | Backup arrangements, restoration and data availability |
+| Vulnerability Management & Security Updates | Security patching and vulnerability exposure |
 
-## Project Structure
+The assessment uses a hypothetical deployment. No actual production Nextcloud environment has been inspected.
+
+## 4. Risk Assessment Methodology
+
+A qualitative 5×5 risk scoring methodology is used.
+
+**Risk Score = Likelihood × Impact**
+
+### Likelihood
+
+| Score | Level |
+|---|---|
+| 1 | Rare |
+| 2 | Unlikely |
+| 3 | Possible |
+| 4 | Likely |
+| 5 | Almost Certain |
+
+### Impact
+
+| Score | Level |
+|---|---|
+| 1 | Insignificant |
+| 2 | Minor |
+| 3 | Moderate |
+| 4 | Major |
+| 5 | Severe |
+
+### Risk Classification
+
+| Score | Rating |
+|---|---|
+| 1–4 | Low |
+| 5–9 | Moderate |
+| 10–16 | High |
+| 17–25 | Critical |
+
+These scoring levels and risk bands are defined for this project. They are not prescribed scoring thresholds by ISO/IEC 27001.
+
+Risk scores are preliminary, scenario-based assessments. Likelihood and impact rationales are documented in the assessment register.
+
+## 5. Key Project Deliverables
+
+The project currently includes:
+
+- Project scope and assessment approach.
+- Information asset inventory.
+- Threat and vulnerability register.
+- Risk scoring methodology.
+- Risk assessment and treatment register.
+- Final GRC assessment report.
+
+The risk register contains six preliminary risk records, with proposed treatment actions documented for each risk.
+
+All six risks are currently classified as High under the project-defined methodology. Residual risk remains pending validation, and treatment actions are documented as Not Started.
+
+## 6. Risk Treatment Approach
+
+Proposed treatment actions address areas such as:
+
+- Reviewing user access permissions and MFA requirements.
+- Applying security updates to relevant infrastructure components.
+- Restricting database access and applying least privilege.
+- Reviewing external file-sharing permissions and links.
+- Improving password security and brute-force protection.
+- Establishing backup and restoration testing procedures.
+
+These are recommendations, not claims of implemented or tested security controls.
+
+## 7. Repository Structure
 
 ```text
 Nextcloud-GRC-Security-Assessment/
 │
 ├── 00-Project-Governance/
+│   └── Project Scope and Assessment Approach.pdf
+│
 ├── 01-Assessment-Scope/
+│   ├── Assessment-Scope.md
+│   └── Asset-Inventory.csv
+│
 ├── 02-Asset-Management/
+│
 ├── 03-Threat-Vulnerability/
+│
 ├── 04-Risk-Management/
+│   ├── Nextcloud-GRC-Risk-Assessment-Register.xlsx
+│   └── Risk-Assessment-Methodology.pdf
+│
 ├── 05-ISO-27001/
 ├── 06-Control-Mapping/
 ├── 07-Evidence-Management/
 ├── 08-Findings-and-Remediation/
+│
 ├── 09-Reports/
+│   └── GRC-Assessment-Report.pdf
+│
 ├── 10-References/
 │
 ├── README.md
 └── .gitignore
 ```
 
-## Assessment Approach
+## 8. Scope and Limitations
 
-The project will follow a structured assessment process:
+This is an independent educational and portfolio-based assessment.
 
-1. Understand the application and its business purpose.
-2. Establish the assessment scope and document assumptions.
-3. Identify information assets and relevant dependencies.
-4. Identify potential threats and security weaknesses.
-5. Assess risks using a documented risk methodology.
-6. Develop risk treatment recommendations.
-7. Review relevant ISO/IEC 27001:2022 requirements and controls.
-8. Document control applicability and required evidence.
-9. Record assessment findings and remediation activities.
-10. Prepare assessment documentation and reports.
+It is not:
 
-## Scope and Limitations
+- An official Nextcloud security audit.
+- A penetration test or technical security assessment.
+- An ISO/IEC 27001 certification or conformity assessment.
+- A legal or regulatory compliance opinion.
+- Verification of a real production deployment.
 
-The assessment will use a hypothetical self-hosted Nextcloud deployment as its reference scenario.
+The assessment does not claim that security controls are implemented or effective without supporting evidence. Proposed treatments have not been represented as completed, and residual risk has not been confirmed.
 
-It is an independent educational and portfolio exercise, not an official Nextcloud security audit, penetration test, certification assessment or legal compliance opinion.
+No production customer information, credentials or confidential organisational data are included.
 
-Deployment-specific configurations, security control implementation and effectiveness will not be claimed as verified without appropriate supporting evidence.
-
-No production customer information, credentials or confidential organisational data will be included.
-
-## Official References
+## 9. References
 
 - [Nextcloud Official Website](https://nextcloud.com/)
 - [Nextcloud Documentation](https://docs.nextcloud.com/)
 - [Nextcloud Server Repository](https://github.com/nextcloud/server)
 - [ISO/IEC 27001:2022](https://www.iso.org/standard/27001)
 
-## Current Project Status
+## 10. Project Status
 
-**Phase 0 – Repository Foundation**
-
-- [x] Repository structure created
-- [x] Initial project documentation prepared
-- [ ] Project governance and assessment scope
-- [ ] Asset inventory
-- [ ] Threat and vulnerability assessment
-- [ ] Risk assessment and treatment
-- [ ] ISO 27001 assessment
-- [ ] Evidence and findings documentation
-- [ ] Final assessment reports
+| Activity | Status |
+|---|---|
+| Repository foundation | Completed |
+| Project scope documentation | Prepared |
+| Asset inventory | Prepared |
+| Threat and vulnerability register | Prepared in workbook |
+| Risk scoring methodology | Prepared |
+| Risk register | Prepared – 6 preliminary risks |
+| Risk treatment plan | Prepared – 6 proposed actions |
+| Final assessment report | Prepared |
+| Control validation | Pending |
+| Treatment implementation | Not Started |
+| Residual risk validation | Pending |
 
 ---
 
-Developed as an independent GRC and Information Security learning project.
+**Developed as an independent GRC and Information Security learning project.**
